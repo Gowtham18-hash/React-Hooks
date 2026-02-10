@@ -1,3 +1,8 @@
+/*
+useState hooks uses state variable to track the state and lifecycle of a component.
+using useState hooks we can render a particular component.
+*/
+
 import { useState } from 'react'
 function App() {
 
